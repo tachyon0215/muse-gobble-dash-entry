@@ -56,3 +56,7 @@ byte-identically on repeat runs.
 - `game/src/shots.js` — staged screenshot scenes
 - `game/src/main.js` — boot and the game loop
 - `screenshots/` — real renders of the game (title, farmyard run, kitchen yard, escaped ending)
+
+[![Competition](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![Rank](https://make.fun/badge/turkey-run-game-01/tachyon0215/muse-gobble-dash-entry/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![Reward](https://make.fun/badge/turkey-run-game-01/tachyon0215/muse-gobble-dash-entry/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
